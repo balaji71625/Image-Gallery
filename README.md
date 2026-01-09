@@ -31,13 +31,6 @@ This project focuses on clean UI, smooth navigation, and basic DOM manipulation 
 
 ---
 
-## 📸 Preview
-![Image Gallery Preview](preview.png)
-
-> *(Add a screenshot named `preview.png` to the project root for better presentation)*
-
----
-
 ## 🎯 Learning Outcomes
 - Improved understanding of **DOM manipulation**
 - Better handling of **event listeners**
@@ -59,4 +52,4 @@ If you like this project, feel free to ⭐ the repository!
 
 ### 🔗 Connect with Me
 - GitHub: https://github.com/balaji71625
-- LinkedIn: *(add your LinkedIn profile link here)*
+- LinkedIn: www.linkedin.com/in/balaji-vanasetty
