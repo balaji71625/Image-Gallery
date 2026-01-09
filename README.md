@@ -6,7 +6,7 @@ This project focuses on clean UI, smooth navigation, and basic DOM manipulation 
 ---
 
 ## 🚀 Live Demo
-👉 
+👉 https://balaji71625.github.io/Image-Gallery/
 
 ---
 
